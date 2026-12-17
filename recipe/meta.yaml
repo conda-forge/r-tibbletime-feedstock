@@ -3,7 +3,7 @@
 
 package:
   name: r-tibbletime
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f3b16c567737d38c40945541732e8ac9e8ab5317d7c253163c90d56055db35fe
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
